@@ -4,8 +4,6 @@ A Python simulation of how an infection moves through a population over 350 days
 
 ![Infection spreading across the grid](infection_simulation.gif)
 
-![Infection spreading across the grid](infection_simulation.gif)
-
 ## What's in the model
 
 People move between states over the course of the simulation instead of the usual three (susceptible, infected, recovered).
